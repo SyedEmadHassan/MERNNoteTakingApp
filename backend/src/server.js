@@ -18,4 +18,3 @@ app.listen(5000,()=>{
 })
 
 
-// mongodb+srv://syedhassan4503_db_user:N4MPZCnKXo0G8FZV@cluster0.cal5fgr.mongodb.net/?appName=Cluster0
